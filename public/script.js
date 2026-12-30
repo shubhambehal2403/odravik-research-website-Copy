@@ -17,5 +17,5 @@ enquiryForm?.addEventListener("submit",(event)=>{
     "Research requirement: "+enquiryType+"\n\n"+
     "Details:\n"+details
   );
-  window.location.href="mailto:contact@odravikresearch.com?subject="+subject+"&body="+body;
+  window.location.href="mailto:info@odravikresearch.com?subject="+subject+"&body="+body;
 });
