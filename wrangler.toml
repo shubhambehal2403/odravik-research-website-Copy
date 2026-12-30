@@ -1,0 +1,5 @@
+name = "odravik-research-website-copy"
+compatibility_date = "2026-12-30"
+
+[assets]
+directory = "./public"
