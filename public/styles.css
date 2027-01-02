@@ -20,3 +20,5 @@
 .form-note{grid-column:1 / -1;font-size:11px!important;line-height:1.65!important;color:#9eb1c7!important;margin:0!important;max-width:none!important}
 @media(max-width:800px){.contact-panel{display:block}.contact-form{margin-top:32px;grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.contact-form{grid-template-columns:1fr}.form-row-full,.contact-submit,.form-note{grid-column:1}}
+.site-header .brand{display:flex!important;align-items:center!important;height:74px!important;padding:0!important;overflow:hidden}
+.site-header .brand-logo{width:150px!important;height:60px!important;object-fit:cover;object-position:50% 35%;margin:0!important;transform:none!important}
